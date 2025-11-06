@@ -79,17 +79,23 @@ Scan QR with your phone or run in simulator.
 
 ### 🧩 Folder Structure
 ```txt
-app/
-│
-├── _layout.tsx            ← Root stack layout (keep this)
-├── (tabs)/                ← Tab navigation folder
-│   ├── _layout.tsx        ← Tab Navigator here ✅
-│   ├── home.tsx           ← Home Screen
-│   ├── workouts.tsx       ← Workout Screen
-│   ├── goals.tsx          ← Goal Screen
-│   └── profile.tsx        ← Profile Screen
-│
-└── index.tsx              ← Redirects to tabs automatically
+FIT/
+├── app/
+│   ├── _layout.tsx  
+│   └── index.tsx
+├── contexts/
+│   └── ThemeContext.tsx
+├── assets/
+│   └── images/
+│       ├── android-icon-background.png
+│       ├── F-favicon.png
+│       ├── F-icon.png
+│       ├── Fore.png
+│       ├── Mono.png
+│       └── splash.png
+├── package.json
+├── app.json
+└── tsconfig.json
 ```
 
 ### 🎨 UI Style
